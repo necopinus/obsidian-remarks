@@ -4,5 +4,6 @@
   "cssTheme": "Minimal",
   "showViewHeader": true,
   "translucency": false,
-  "baseFontSize": 16
+  "baseFontSize": 16,
+  "showRibbon": true
 }
